@@ -34,7 +34,7 @@ int main (){
              newnode->right = NULL;
              nodes[i] = newnode;
         }else{
-            nodes[i] = NULL;
+            nodes[i] = "0";
         }
     }
      for(int i=0;i<no_of_nodes/2;i++){
